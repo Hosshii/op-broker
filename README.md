@@ -59,7 +59,7 @@ ssh -R 50052:127.0.0.1:50052 user@remote-server
 | `crates/macos-remote-protocol` | Proto 定義と Rust バインディング |
 
 ```bash
-nix develop                # Rust 1.92 と protoc
+nix develop                # Rust 1.100.1 と protoc
 cargo build --release
 cargo test --workspace
 nix flake check
